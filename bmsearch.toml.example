@@ -1,0 +1,15 @@
+# Copy to bmsearch.toml (or ~/.config/bmsearch/config.toml) and edit.
+
+[db]
+dsn = "postgresql://postgres:postgres@localhost:5432/bitmagnet"
+
+[magnet]
+trackers = []
+
+[search]
+page_size = 10
+pool = 2000
+
+[timeout]
+fts_ms = 240000
+name_ms = 45000

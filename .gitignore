@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# tests / tooling
+.pytest_cache/
+.coverage
+htmlcov/
+
+# local config: contains a DSN with credentials -- never commit it
+bmsearch.toml
+*.local.toml
+
+# ad-hoc output used while testing against the real database
+.out.json
+*.tmp
+
+# scratch scripts used while patching (never commit)
+.doc*.py
+.patch*.py
+.p[0-9]*.py
+.fix_*.py
+.trace*.py
